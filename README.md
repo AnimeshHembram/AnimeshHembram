@@ -3,7 +3,7 @@
 <tr>
 <td width="75%" align="center" valign="middle">
 <!-- MARVEL_BANNER_START -->
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeHF2MGl2OGs5bWozc2dkcHQycnFxdmtqeXhrcHkyZzFmbTg3aWR6NyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MMiwnuJfzLrPTgyWIC/giphy.gif">
+<img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MW9tdDVhNWh6dTN0M21icWRhNm9kOGRidHlybGo4dTA1NTF6eTU0cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3ov9jOjo4n7HASUu8U/giphy.gif">
 <!-- MARVEL_BANNER_END -->
 </td>
 <td width="25%" align="center" valign="middle">
